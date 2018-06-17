@@ -7,3 +7,5 @@ The following sequence diagram depicts the interactions between the user (Anonym
 - A user can search for a song by title/artist/album/genre/playlist. Once the results are fetched, he/she can view the complete description of a particular track.
 - A user can also play the track.
 - A user can like/follow the track.
+
+![Track - sequence diagram](https://github.com/sreekmatta/cs5200_summer2018_the_vikings/blob/master/uml%20diagrams/track-sequence-diagram.png)
