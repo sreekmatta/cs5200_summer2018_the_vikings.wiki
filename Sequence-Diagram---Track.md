@@ -8,4 +8,4 @@ The following sequence diagram depicts the interactions between the user (Anonym
 - A user can also play the track.
 - A user can like/follow the track.
 
-![Track - sequence diagram](https://github.com/sreekmatta/cs5200_summer2018_the_vikings/blob/master/uml%20diagrams/track-sequence-diagram.png)
+![Track - sequence diagram](https://github.com/sreekmatta/cs5200_summer2018_the_vikings/blob/master/uml%20diagrams/track-domain-object-sequence-diagram.png)
