@@ -3,7 +3,7 @@ We have set out to build a music streaming service for users, who can listen to 
 by different artists. The system also allows advertisers to promote their products; which are displayed to
 the users of the service.
 
-## Proposed Solution
+## Proposed Solution: Usage of APIs
 A user will be able to login to the system and can search his/her favorite songs. The user can also search
 for albums, artists, and playlists that are made available on the website. The user can create his/her own
 customized playlists containing any number of songs of his/her choosing. The song library on the website
