@@ -50,7 +50,7 @@ more songs.
 * Album - Playlist: An album could be a playlist and vice versa.
 
 ## Class diagram
-![Class diagram](https://github.com/sreekmatta/cs5200_summer2018_the_vikings/blob/master/uml%20diagrams/music-hub-class-diagram.png)
+![Class diagram](https://github.com/sreekmatta/cs5200_summer2018_the_vikings/blob/master/uml%20diagrams/music-hub-class-diagram-updated.png)
 
 ## Sequence diagram: Track
 ![Sequence Diagram](https://github.com/sreekmatta/cs5200_summer2018_the_vikings/blob/master/uml%20diagrams/track-domain-object-sequence-diagram.png)
